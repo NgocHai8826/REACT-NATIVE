@@ -114,20 +114,10 @@ const styles = StyleSheet.create({
 
 ---
 
-## 3. Cách chạy ứng dụng
 
-1. **Chạy trực tiếp trên Expo Snack:**
-   - Truy cập https://snack.expo.dev/@ngochai08/app
-   - Chọn **Web** (xem trực tiếp trên trình duyệt), **My Device** (quét QR bằng ứng dụng **Expo Go**), hoặc **iOS / Android** (trình giả lập trực tuyến).
-2. **Chạy từ tệp `App.js`:**
-   - Mở https://snack.expo.dev/, dán hoặc import nội dung [`App.js`](./App.js) vào trình soạn thảo rồi chạy xem trước.
-   - *(Nếu chạy trên máy cục bộ bằng dự án Expo có sẵn, thay thế nội dung `App.js` của dự án đó bằng tệp `App.js` này và chạy `npx expo start`.)*
+## 3. Kết quả cuối cùng
 
----
-
-## 4. Kết quả cuối cùng
-
-### 4.1. Tổng hợp kết quả kiểm thử (theo `TRA_LOI.md`)
+### 3.1. Tổng hợp kết quả kiểm thử (theo `TRA_LOI.md`)
 
 | Mã test | Kịch bản kiểm thử | Kết quả quan sát | Kết luận |
 | :---: | :--- | :--- | :---: |
@@ -136,7 +126,7 @@ const styles = StyleSheet.create({
 | **T3** | Nhập 5 dấu cách `"     "` → nhấn **Lưu** | Không thay đổi vùng kết quả, vẫn giữ `"Nội dung đã lưu: Bài kiểm tra"` | Đạt — đã kiểm chứng |
 | **T4** | Nhập `"Hoàn thành"` khi đang lưu `"Bài kiểm tra"` → nhấn **Xóa** | Ô nhập trở về trống, vùng kết quả hiển thị `"Chưa lưu nội dung"` | Đạt — đã kiểm chứng |
 
-### 4.2. Hình ảnh minh họa (`evidence/`)
+### 3.2. Hình ảnh minh họa (`evidence/`)
 
 | Trạng thái sau khi Lưu (`Ketqua_Luu.png`) | Trạng thái sau khi Xóa (`KetQua_Xoa.png`) |
 | :---: | :---: |
