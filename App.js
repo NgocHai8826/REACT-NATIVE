@@ -1,10 +1,17 @@
+import React from 'react';
+import { Platform, StatusBar as RNStatusBar, StyleSheet, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import Home from './components/Home';
 
+/**
+ * Cách 2 (đang dùng mặc định):
+ * Tách các component Header, Main, Footer, Home thành các tập tin JS riêng
+ * trong thư mục ./components và kết hợp trong App.js.
+ */
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
+      <Home />
       <StatusBar style="auto" />
     </View>
   );
@@ -14,7 +21,6 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
+    paddingTop: Platform.OS === 'android' ? RNStatusBar.currentHeight || 24 : 44,
   },
 });
