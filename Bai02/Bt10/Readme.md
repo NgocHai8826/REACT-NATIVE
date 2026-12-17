@@ -1,4 +1,4 @@
-# ShoppingApp 
+# ShoppingApp · GunplaStore
 
 - **Tên bài nộp:** `ShoppingApp`
 - **Link ứng dụng trên Expo Snack:** https://snack.expo.dev/@ngochai0808/shoppingapp
